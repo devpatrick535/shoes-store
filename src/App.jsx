@@ -7,7 +7,7 @@ import {
   FaCreditCard,
   FaStar,
   FaPlus,
-  IoCartSharp ,
+ 
  
 } from "react-icons/fa";
 
